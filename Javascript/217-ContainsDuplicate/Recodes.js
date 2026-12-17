@@ -1,3 +1,19 @@
+// #region 55 -- Dec 16, 2026
+/**
+ * @param {number[]} nums
+ * @return {boolean}
+ */
+var containsDuplicate = function (nums) {
+  const set = new Set();
+  for (const num of nums) {
+    if (set.has(num)) return true;
+    set.add(num);
+  }
+  return false;
+};
+
+// #endregion
+
 // #region 54 -- October 9,  2026
 /**
  * @param {number[]} nums
