@@ -1,3 +1,18 @@
+// #region 38 -- Dec 27, 2026
+
+var isAnagram = function (s, t) {
+  if (s.length !== t.length) return false;
+  let frequencyCounter = new Array(26).fill(0);
+  const offset = "a".charCodeAt(0);
+  for (let i = 0; i < s.length; i++) {
+    frequencyCounter[s.charCodeAt(i) - offset]++;
+    frequencyCounter[t.charCodeAt(i) - offset]--;
+  }
+  return frequencyCounter.every((count) => count === 0);
+};
+
+// #endregion
+
 // #region 37 -- December 20, 2026
 
 // Time Complexity: O(n) -- where n is the number of characters in either string. We must traverse the entire string to count the frequency of each letter of the alphabet.
