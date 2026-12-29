@@ -1,3 +1,24 @@
+// #region 4 -- Dec 28, 2026
+/**
+ * @param {string[]} strs
+ * @return {string}
+ */
+
+// Time Complexity: O(n) - where n is the number of characters in the first string. Worst case scenario the entire first string is the prefix so we must traverse the entire string.
+// Space Complexity: O(1) -- we are traversing the strings in place. 
+var longestCommonPrefix = function(strs){
+    if (!strs || strs.length === 0) return "";
+    for (let i = 0; i < strs[0].length; i++){
+        for(const s of strs){
+            if(s[i] !== strs[0][i])
+            return s.slice(0,i);
+        }
+    }
+    return strs[0];
+}
+
+// #endregion 
+]
 // #region 3 -- August 28, 2026
 /**
  * @param {string[]} strs
